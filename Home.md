@@ -1,5 +1,7 @@
 # Welcome to the gpx-smoother-vue wiki!
 
+This version of the GPX smoother can be found at: https://www.potter.ca/Biking/smoother-beta/index.html#/
+
 The GPX Smoother lets you load a GPX file, and smooth out the elevation, to make it easier to ride in your
 favourite trainer software.
 
